@@ -4,17 +4,17 @@ Easy example without a button to show
 
 **index.html**
 
-<html>
-  <head>
-    <title>React Notification</title>
-	<link rel="shortcut icon" href="#" />
-	<link rel="stylesheet" href="app.css" />
-  </head>
-  <body>
-    <div id="app1"></div>
-  </body>
-  <script src="bundle.js"></script>  
-</html>
+`<html>`
+  `<head>`
+    `<title>React Notification</title>`
+	`<link rel="shortcut icon" href="#" />`
+	`<link rel="stylesheet" href="app.css" />`
+  `</head>`
+  `<body>`
+    `<div id="app1"></div>`
+  `</body>`
+  `<script src="bundle.js"></script>  `
+`</html>`
 
 **webpack.config.js**
 
