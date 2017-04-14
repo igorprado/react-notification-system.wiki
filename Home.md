@@ -1,7 +1,7 @@
-import React from 'react';
-import ReactDOM from 'react-dom';
-import ShowPopupMessage from './mensaje';
-import Custom from './custom';
+> import React from 'react';
+> import ReactDOM from 'react-dom';
+> import ShowPopupMessage from './mensaje';
+> import Custom from './custom';
 
 const showcase = [
   {
