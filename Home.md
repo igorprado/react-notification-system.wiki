@@ -1,1 +1,2 @@
-....
+## Example leveraging React Context under Visual Studio 2017 React Webpack Typescript template project
+[see this comment](https://github.com/igorprado/react-notification-system/issues/72#issuecomment-336266223)
